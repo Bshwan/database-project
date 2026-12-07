@@ -1,0 +1,11 @@
+-- Sample schema for the Git tutorial
+CREATE TABLE students (
+    student_id   INT PRIMARY KEY,
+    full_name    VARCHAR(100) NOT NULL,
+    email        VARCHAR(100) UNIQUE
+);
+
+CREATE TABLE courses (
+    course_id    INT PRIMARY KEY,
+    title        VARCHAR(100) NOT NULL
+);
